@@ -1,0 +1,23 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+venv-tf/
+
+# --- Environment & Config ---
+.env
+.wslconfig
+
+# --- IDEs ---
+.vscode/
+.idea/
+
+# --- Docker & System ---
+.docker/
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store

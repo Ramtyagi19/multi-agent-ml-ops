@@ -1,0 +1,11 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    # This maps your local folder to the container folder
+    # Allowing you to update code locally and see changes instantly
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
